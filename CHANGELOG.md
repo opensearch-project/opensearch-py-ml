@@ -12,6 +12,7 @@ Inspired from [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - Support `query_prefix` for asymmetric models in the model config, model uploader workflow and auto-tracing ([#631](https://github.com/opensearch-project/opensearch-py-ml/pull/631))
 
 ### Changed
+- Bump the ml-models release Jenkins library to 13.11.1 ([#636](https://github.com/opensearch-project/opensearch-py-ml/pull/636))
 - Set upperbound for transformers in semantic highlighter requirements to fix compatibility issue ([#599](https://github.com/opensearch-project/opensearch-py-ml/pull/599))
 - Update semantic highlighting sagemaker endpoint deploy scripts ([#585](https://github.com/opensearch-project/opensearch-py-ml/pull/585))
 - Update doc workflow to use 2.19.0 ([#598](https://github.com/opensearch-project/opensearch-py-ml/pull/598))
