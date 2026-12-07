@@ -22,6 +22,7 @@ Inspired from [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - Update model upload history -  opensearch-project/opensearch-neural-embed-v1 (v.1.0.0)(TORCH_SCRIPT) by @nathaliellenaa ([#635](https://github.com/opensearch-project/opensearch-py-ml/pull/635))
 - Update pretrained_models_all_versions.json (2026-12-07 12:30:42) by @nathaliellenaa ([#638](https://github.com/opensearch-project/opensearch-py-ml/pull/638))
 - Update model upload history -  opensearch-project/opensearch-neural-embed-v1 (v.1.0.0)(ONNX) by @nathaliellenaa ([#640](https://github.com/opensearch-project/opensearch-py-ml/pull/640))
+- Update pretrained_models_all_versions.json (2026-12-07 13:57:03) by @nathaliellenaa ([#641](https://github.com/opensearch-project/opensearch-py-ml/pull/641))
 
 ### Fixed
 - Create model upload history and model listing PRs from opensearch-ci-bot's fork ([#633](https://github.com/opensearch-project/opensearch-py-ml/pull/633))
