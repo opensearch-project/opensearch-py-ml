@@ -341,5 +341,16 @@
         "description": "A metrics correlation model that detects anomalous events in time series data by identifying when multiple metrics simultaneously display unusual behavior."
       }
     }
+  },
+  {
+    "name": "amazon/neural-embed/opensearch-neural-embed-v1",
+    "versions": {
+      "1.0.0": {
+        "format": [
+          "torch_script"
+        ],
+        "description": "This is a dense embedding model: It maps queries and passages to 2048-dimensional vectors for semantic search. Queries use an instruction prompt, applied automatically through query_prefix."
+      }
+    }
   }
 ]
