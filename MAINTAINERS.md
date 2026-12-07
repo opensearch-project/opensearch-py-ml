@@ -10,7 +10,6 @@ This document contains a list of maintainers in this repo. See [opensearch-proje
 | Alec Greaves-Tunnell | [greaa-aws](https://github.com/greaa-aws)        | Amazon      |
 | Yaliang Wu  | [ylwu-amzn](https://github.com/ylwu-amzn)                 | Amazon      |
 | Bhavana Goud Ramaram | [rbhavna](https://github.com/rbhavna)            | Amazon      |
-| Jing Zhang           | [jngz-es](https://github.com/jngz-es)            | Amazon      |
 | Sicheng Song         | [b4sjoo](https://github.com/b4sjoo)              | Amazon      |
 | Yerzhaisang Taskali  | [Yerzhaisang](https://github.com/Yerzhaisang)    | Independent |
 | Nathalie Jonathan    | [nathaliellenaa](https://github.com/nathaliellenaa) | Amazon      |
@@ -21,3 +20,4 @@ This document contains a list of maintainers in this repo. See [opensearch-proje
 | Maintainer             | GitHub ID                                   | Affiliation |
 |----------------------|---------------------------------------------|-------------|
 | Mingshi Liu       | [mingshl](https://github.com/mingshl)           | Amazon      |
+| Jing Zhang | [jngz-es](https://github.com/jngz-es) | Amazon |
