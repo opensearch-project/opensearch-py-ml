@@ -10,6 +10,7 @@ Inspired from [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - Update documentation for <u>model registration</u> to reflect new options and usage. ([#591](https://github.com/opensearch-project/opensearch-py-ml/pull/591))
 - Support exporting ONNX models over 2 GB by packaging the external `.onnx.data` file ([#626](https://github.com/opensearch-project/opensearch-py-ml/pull/626))
 - Support `query_prefix` for asymmetric models in the model config, model uploader workflow and auto-tracing ([#631](https://github.com/opensearch-project/opensearch-py-ml/pull/631))
+- Add SageMaker inference code for the Japanese semantic highlighter model opensearch-semantic-highlighter-ja-v1
 
 ### Changed
 - Bump the ml-models release Jenkins library to 13.11.1 ([#636](https://github.com/opensearch-project/opensearch-py-ml/pull/636))

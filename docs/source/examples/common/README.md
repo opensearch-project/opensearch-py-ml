@@ -64,6 +64,7 @@ cd ../embedding_models
 
 **Semantic Highlighting:**
 - `opensearch-semantic-highlighter`
+- `opensearch-semantic-highlighter-ja` (Japanese)
 - `modernbert`
 
 **Embedding Models:**
