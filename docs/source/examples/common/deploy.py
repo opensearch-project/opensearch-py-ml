@@ -29,6 +29,12 @@ MODEL_CONFIGS = {
         's3_prefix': 'opensearch-semantic-highlighter',
         'task_type': 'semantic_highlighting'
     },
+    'opensearch-semantic-highlighter-ja': {
+        'model_name': 'opensearch-project/opensearch-semantic-highlighter-ja-v1',
+        'endpoint_prefix': 'opensearch-semantic-highlighter-ja',
+        's3_prefix': 'opensearch-semantic-highlighter-ja',
+        'task_type': 'semantic_highlighting'
+    },
     'modernbert': {
         'model_name': 'answerdotai/ModernBERT-base',
         'endpoint_prefix': 'modernbert-highlighter',

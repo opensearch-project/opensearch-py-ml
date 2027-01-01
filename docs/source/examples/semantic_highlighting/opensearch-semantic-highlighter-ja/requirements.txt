@@ -1,0 +1,4 @@
+torch>=2.6.0
+transformers==5.27.1
+safetensors>=0.8.0
+ja-ginza==5.3.0
